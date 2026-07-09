@@ -1,13 +1,13 @@
-FROM node:22
+FROM node:22-alpine
 
 WORKDIR /app
 
-COPY package*.json ./
+COPY package*.json .
 
 RUN npm ci
 
-COPY src/index.js ./src/index.js
+COPY . .
 
-EXPOSE 3000
+ENV PORT=5000
 
-CMD [ "node", "src/index.js"  ]
+CMD ["node", "src/index.js"]
