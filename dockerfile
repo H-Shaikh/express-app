@@ -1,14 +1,13 @@
-FROM node:22-alpine
-
+FROM node:22-alpine AS build
 WORKDIR /app
-
 COPY package*.json .
-
 RUN npm ci
 
-COPY . .
 
-ENV PORT=5000
-ENV APP_NAME="My Awesome Application"
+FROM gcr.io/distroless/nodejs22
+WORKDIR /app
+COPY --from=build /app/node_modules node_modules
+COPY src src
+ENV PORT=3000
 
-CMD ["node", "src/index.js"]
+CMD ["src/index.js"]

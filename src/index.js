@@ -5,7 +5,7 @@ const app = express();
 const port = process.env.PORT;
 
 app.get('/', (req, res) => {
-    res.send(`Helo from ${process.env.APP_NAME}`);
+    res.send('Hello from express');
 })
 
 app.listen(port, () => {
