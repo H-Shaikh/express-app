@@ -1,26 +1,10 @@
 {
-  "name": "express-app",
-  "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "node src/index.js"
-    
-  },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/H-Shaikh/express-app.git"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "type": "commonjs",
-  "bugs": {
-    "url": "https://github.com/H-Shaikh/express-app/issues"
-  },
-  "homepage": "https://github.com/H-Shaikh/express-app#readme",
   "dependencies": {
     "express": "4.19.2"
+  },
+  "devDependencies": {
+    "@types/express": "4.17.21",
+    "jest": "29.7.0",
+    "typescript": "5.5.3"
   }
 }
